@@ -1,0 +1,33 @@
+{
+  "name": "terminal-pet",
+  "version": "1.0.0",
+  "description": "一只住在终端里的像素宠物：会饿、会困、会因为你提交代码而开心。零依赖 Node CLI。",
+  "keywords": [
+    "cli",
+    "terminal",
+    "pet",
+    "ascii",
+    "fun",
+    "git"
+  ],
+  "license": "MIT",
+  "author": "wwwqqs37",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "bin": {
+    "pet": "bin/pet.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/pet.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
